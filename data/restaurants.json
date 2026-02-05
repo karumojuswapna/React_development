@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Karumoju Swapna",
+    "address": "8-3-430/63 Ameerpet",
+    "cuisine": "Mexican",
+    "website": "https://www.bing.com/images/search?view=detailV2&ccid=ElPvvAjP&id=B4F0C855B1E9F9497BCBE9FD1227DB8831FFAA76&thid=OIP.ElPvvAjPYyv_hBcapt-QAAHaFE&mediaurl=https%3a%2f%2fthevendry.com%2fcdn-cgi%2fimage%2fheight%3d1920%2cwidth%3d1920%2cfit%3dcontain%2cmetadata%3dnone%2fhttps%3a%2f%2fs3.us-east-1.amazonaws.com%2fuploads.thevendry.co%2f23052%2f1680193897274_KNIFE_Home_Slider4-1.jpg&exph=1313&expw=1920&q=restaurants&FORM=IRPRST&ck=CECB54D09C13A0DB10822CA55DD5173C&selectedIndex=0&itb=0&idpp=overlayview&ajaxhist=0&ajaxserp=0",
+    "description": "good"
+  },
+  {
+    "name": "test case 2",
+    "address": "hyderabad",
+    "cuisine": "chinese",
+    "website": "https://www.tripadvisor.in/Restaurants",
+    "description": "The place is good"
+  },
+  {
+    "name": "test case 2",
+    "address": "hyderabad",
+    "cuisine": "chinese",
+    "website": "https://www.tripadvisor.in/Restaurants",
+    "description": "very nyc"
+  },
+  {
+    "name": "test case 2",
+    "address": "hyderabad",
+    "cuisine": "chinese",
+    "website": "https://www.tripadvisor.in/Restaurants",
+    "description": "very gud"
+  },
+  {
+    "name": "test case 2",
+    "address": "hyderabad",
+    "cuisine": "chinese",
+    "website": "https://www.tripadvisor.in/Restaurants",
+    "description": "good"
+  }
+]

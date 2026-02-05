@@ -1,0 +1,117 @@
+/* ===== Body & App Centering ===== */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f2f4f8;
+  font-family: Arial, sans-serif;
+  font-size: 70px;
+  margin: 0;
+  flex-direction: column;
+}
+
+/* ===== App Title ===== */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-family:'Times New Roman', Times, serif;
+  color: #981212;
+  
+}
+
+/* ===== Container for multiple products ===== */
+.app-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ===== Counter Card / Product Card ===== */
+.counter-box {
+  background: white;
+  padding: 30px 20px;
+  width: 280px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  margin: 15px;
+}
+
+/* ===== Product Image ===== */
+.product-image {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* ===== Product Name ===== */
+.counter-box h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* ===== Product Price ===== */
+.counter-box h2 {
+  font-size: 20px;
+  margin: 5px 0 15px 0;
+  color: #555;
+}
+
+/* ===== Quantity Controls ===== */
+.counter-box div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Buttons */
+.counter-box button {
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  margin: 0 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.counter-box button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.counter-box button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Quantity number */
+.counter-box span {
+  font-size: 20px;
+  font-weight: bold;
+  width: 40px;
+  display: inline-block;
+  text-align: center;
+}
+
+/* ===== Total Price ===== */
+.counter-box p {
+  font-size: 16px;
+  margin: 5px 0;
+  color: #333;
+}
+
+.counter-box p:last-child {
+  font-size: 14px;
+  color: red;
+  margin-top: 10px;
+}
